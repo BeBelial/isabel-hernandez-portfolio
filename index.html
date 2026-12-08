@@ -197,6 +197,32 @@ h2 .o{-webkit-text-stroke:2px var(--white);color:transparent}
 .so:hover .ar{transform:translate(3px,-3px)}
 @media(max-width:820px){.contact-grid,.socials{grid-template-columns:1fr}.ct .val{white-space:normal;font-size:clamp(19px,5.6vw,28px)}.mailwrap .ct{padding-bottom:58px}}
 footer{padding:30px 0;text-align:center;opacity:.55}
+
+/* BOOK */
+#book{background:linear-gradient(180deg,var(--ink),var(--navy) 60%,var(--ink))}
+.measures{display:flex;flex-wrap:wrap;gap:0;margin:34px 0 40px;border:1.5px solid var(--cyan)}
+.measures div{flex:1 1 140px;padding:18px 22px;border-right:1.5px solid var(--cyan)}
+.measures div:last-child{border-right:0}
+.measures .mono{color:var(--cyan);display:block;margin-bottom:6px}
+.measures b{font-family:'Anton';font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1}
+.measures b small{font-family:'Space Mono',monospace;font-size:.9rem;color:var(--ice);margin-left:4px}
+.book{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.book a{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;background:var(--navy);outline:1.5px solid transparent;transition:outline-color .2s}
+.book a:hover,.book a:focus-visible{outline-color:var(--cyan)}
+.book img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.book a:hover img{transform:scale(1.04)}
+.book a span{position:absolute;left:10px;bottom:10px;background:rgba(3,6,26,.75);color:var(--cyan);padding:3px 8px}
+.book .wide{grid-column:span 2;aspect-ratio:auto}
+.book-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.book-cta a{border:1.5px solid var(--cyan);color:var(--cyan);padding:10px 18px;text-decoration:none}
+.book-cta a:hover{background:var(--cyan);color:var(--ink)}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(3,6,26,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:92vw;box-shadow:0 0 60px rgba(31,60,255,.5)}
+.lb button{position:absolute;background:none;border:1.5px solid var(--cyan);color:var(--cyan);width:48px;height:48px;font-size:22px;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .p{left:18px;top:50%}.lb .n{right:18px;top:50%}
+@media(max-width:900px){.book{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.measures div{flex:1 1 45%;border-right:0;border-bottom:1.5px solid var(--cyan)}.measures div:nth-child(odd){border-right:1.5px solid var(--cyan)}.book{gap:8px}.lb .p,.lb .n{top:auto;bottom:18px}}
 </style>
 </head>
 <body>
@@ -209,6 +235,7 @@ footer{padding:30px 0;text-align:center;opacity:.55}
     <li><a href="#universo">Universo</a></li>
     <li><a href="#contenido">Contenido</a></li>
     <li><a href="#colabora">Colabora</a></li>
+    <li><a href="#book">Book</a></li>
     <li><a href="#contacto">Contacto</a></li>
   </ul>
 </nav>
@@ -333,9 +360,38 @@ footer{padding:30px 0;text-align:center;opacity:.55}
   </div>
 </section>
 
+<section id="book">
+  <div class="wrap">
+    <span class="label mono">06 — Book</span>
+    <h2>Book <span class="o">publicitario</span></h2>
+    <p class="lead">Fotos naturales recientes sobre fondo neutro: cara, manos, cuerpo entero, perfiles y poses naturales. Isabel vive en Madrid y tiene disponibilidad para castings presenciales y online.</p>
+    <div class="measures">
+      <div><span class="mono">Pecho</span><b>79<small>cm</small></b></div>
+      <div><span class="mono">Cintura</span><b>64<small>cm</small></b></div>
+      <div><span class="mono">Cadera</span><b>95<small>cm</small></b></div>
+      <div><span class="mono">Ciudad</span><b>Madrid</b></div>
+    </div>
+    <div class="book" id="bookgrid">
+      <a href="img/book/isabel-01.jpg" data-i="0"><img src="img/book/isabel-01-sm.jpg" alt="Isabel Hernández Sagredo · cara" loading="lazy" width="540" height="720"><span class="mono">Cara</span></a>
+      <a href="img/book/isabel-02.jpg" data-i="1"><img src="img/book/isabel-02-sm.jpg" alt="Isabel Hernández Sagredo · manos" loading="lazy" width="540" height="720"><span class="mono">Manos</span></a>
+      <a href="img/book/isabel-03.jpg" data-i="2"><img src="img/book/isabel-03-sm.jpg" alt="Isabel Hernández Sagredo · manos" loading="lazy" width="540" height="720"><span class="mono">Manos</span></a>
+      <a href="img/book/isabel-04.jpg" data-i="3"><img src="img/book/isabel-04-sm.jpg" alt="Isabel Hernández Sagredo · cuerpo entero" loading="lazy" width="540" height="720"><span class="mono">Cuerpo entero</span></a>
+      <a href="img/book/isabel-05.jpg" data-i="4"><img src="img/book/isabel-05-sm.jpg" alt="Isabel Hernández Sagredo · perfil" loading="lazy" width="540" height="720"><span class="mono">Perfil</span></a>
+      <a href="img/book/isabel-06.jpg" data-i="5"><img src="img/book/isabel-06-sm.jpg" alt="Isabel Hernández Sagredo · perfil" loading="lazy" width="540" height="720"><span class="mono">Perfil</span></a>
+      <a href="img/book/isabel-07.jpg" data-i="6"><img src="img/book/isabel-07-sm.jpg" alt="Isabel Hernández Sagredo · natural" loading="lazy" width="540" height="720"><span class="mono">Natural</span></a>
+      <a href="img/book/isabel-08.jpg" data-i="7"><img src="img/book/isabel-08-sm.jpg" alt="Isabel Hernández Sagredo · natural" loading="lazy" width="540" height="720"><span class="mono">Natural</span></a>
+    </div>
+    <div class="book-cta mono">
+      <a href="mailto:amina@asmodevs.es?cc=ihernandezsagredo@hotmail.com&amp;subject=Book%20%C2%B7%20Isabel%20Hern%C3%A1ndez%20Sagredo">Solicitar más material</a>
+      <span style="color:var(--ice)">Videobook, selftape o más fotos bajo petición</span>
+    </div>
+  </div>
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button class="x" type="button" aria-label="Cerrar">×</button><button class="p" type="button" aria-label="Anterior">‹</button><img alt=""><button class="n" type="button" aria-label="Siguiente">›</button></div>
+</section>
+
 <section id="contacto">
   <div class="wrap">
-    <span class="label mono">06 — Hablemos</span>
+    <span class="label mono">07 — Hablemos</span>
     <h2>Paint it <span class="o">blue</span></h2>
     <p class="lead" style="margin:0 auto">Para colaboraciones, envíos PR y campañas:</p>
     <div class="contact-grid">
@@ -389,5 +445,14 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()
 </script>
 <script async src="https://www.instagram.com/embed.js"></script>
 <script async src="https://www.tiktok.com/embed.js"></script>
+<script>
+(function(){var g=document.getElementById('bookgrid'),lb=document.getElementById('lb');if(!g||!lb)return;var as=[].slice.call(g.querySelectorAll('a')),im=lb.querySelector('img'),k=0;
+function show(i){k=(i+as.length)%as.length;im.src=as[k].getAttribute('href');im.alt=as[k].querySelector('img').alt;lb.classList.add('on');document.body.style.overflow='hidden'}
+function hide(){lb.classList.remove('on');document.body.style.overflow=''}
+as.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i)})});
+lb.querySelector('.x').onclick=hide;lb.querySelector('.p').onclick=function(){show(k-1)};lb.querySelector('.n').onclick=function(){show(k+1)};
+lb.addEventListener('click',function(e){if(e.target===lb)hide()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});})();
+</script>
 </body>
 </html>
